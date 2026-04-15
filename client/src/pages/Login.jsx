@@ -27,6 +27,7 @@ const Login = () => {
     } catch (err) {
       const msg = err.response?.data?.message || 'Login failed. Check your credentials.';
       setError(msg);
+      toast.error(msg);
     } finally {
       setLoading(false);
     }

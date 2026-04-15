@@ -26,6 +26,7 @@ const Register = () => {
     } catch (err) {
       const msg = err.response?.data?.message || 'Registration failed. Please try again.';
       setError(msg);
+      toast.error(msg);
     } finally {
       setLoading(false);
     }

@@ -16,11 +16,11 @@ const connectDB = async (retries = 5) => {
     logger.info(`MongoDB connected: ${conn.connection.host}`);
   } catch (error) {
     if (retries === 0) {
-      logger.error('MongoDB connection failed after all retries. Exiting...');
+      logger.error(`MongoDB connection failed after all retries: ${error.message} - Exiting...`);
       process.exit(1);
     }
 
-    logger.warn(`MongoDB connection failed. Retrying in 5s... (${retries} retries left)`);
+    logger.warn(`MongoDB connection failed: ${error.message}. Retrying in 5s... (${retries} retries left)`);
     setTimeout(() => connectDB(retries - 1), 5000);
   }
 };

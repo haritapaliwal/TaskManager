@@ -50,6 +50,11 @@ npm install
 npm run dev               # Starts on http://localhost:5173
 ```
 
+### Default Admin Credentials
+To test the admin panel and RBAC features, use the following default credentials:
+- **Email:** `admin@primetrade.dev`
+- **Password:** `adminpassword123`
+
 ---
 
 ## 🐳 Docker Compose (Recommended)

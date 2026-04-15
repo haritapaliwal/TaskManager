@@ -64,6 +64,45 @@ body {
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   line-height: 1.6;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* ── Dynamic Background Effects ───────────────────────── */
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(140px);
+  opacity: 0.25;
+  animation: floatOrb 25s infinite ease-in-out alternate;
+  pointer-events: none;
+}
+
+body::before {
+  width: 50vw;
+  height: 50vw;
+  background: var(--accent);
+  top: -10vw;
+  left: -10vw;
+}
+
+body::after {
+  width: 45vw;
+  height: 45vw;
+  background: var(--accent-2);
+  bottom: -10vw;
+  right: -10vw;
+  animation-delay: -12s;
+}
+
+@keyframes floatOrb {
+  0% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(10vw, 5vh) scale(1.1); filter: blur(100px); }
+  66% { transform: translate(-5vw, 15vh) scale(0.9); filter: blur(150px); }
+  100% { transform: translate(5vw, -5vh) scale(1.05); filter: blur(120px); }
 }
 
 /* ── Typography ───────────────────────────────────────── */
@@ -219,9 +258,7 @@ select option { background: var(--bg-800); }
   display: flex;
   align-items: center;
   justify-content: center;
-  background:
-    radial-gradient(ellipse 80% 60% at 50% -20%, rgba(79,143,235,0.18) 0%, transparent 70%),
-    var(--bg-900);
+  background: radial-gradient(ellipse 80% 60% at 50% -20%, rgba(79,143,235,0.18) 0%, transparent 70%);
   padding: 1.5rem;
 }
 
