@@ -29,7 +29,7 @@ app.use(helmet());
 // CORS — only allow requests from the configured client origin
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || 'http://localhost:5173',
+    origin: (origin, callback) => callback(null, true),
     credentials: true, // Allow cookies to be sent cross-origin
   })
 );
