@@ -4,13 +4,13 @@ const options = {
   definition: {
     openapi: '3.0.0',
     info: {
-      title: 'PrimeTrade API',
+      title: 'Task Manager API',
       version: '1.0.0',
       description:
         'A production-ready REST API with JWT authentication, RBAC, task management, and full Swagger documentation.',
       contact: {
         name: 'API Support',
-        email: 'support@primetrade.dev',
+        email: 'support@taskmanager.dev',
       },
     },
     servers: [

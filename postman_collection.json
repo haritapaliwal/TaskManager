@@ -1,8 +1,8 @@
 {
   "info": {
-    "_postman_id": "primetrade-api-v1",
-    "name": "PrimeTrade API v1",
-    "description": "Complete Postman collection for the PrimeTrade REST API.\n\nBase URL: {{base_url}}\n\nFlow:\n1. Register or Login to get tokens\n2. Copy `accessToken` from response → Paste in 'Authorization' header (Bearer)\n3. Test all protected endpoints",
+    "_postman_id": "task-manager-api-v1",
+    "name": "Task Manager API v1",
+    "description": "Complete Postman collection for the Task Manager REST API.\n\nBase URL: {{base_url}}\n\nFlow:\n1. Register or Login to get tokens\n2. Copy `accessToken` from response → Paste in 'Authorization' header (Bearer)\n3. Test all protected endpoints",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [

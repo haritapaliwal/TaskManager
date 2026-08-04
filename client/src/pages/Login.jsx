@@ -37,8 +37,8 @@ const Login = () => {
     <div className="auth-page">
       <div className="auth-card">
         <div className="auth-header">
-          <div className="auth-logo">PT</div>
-          <h1>Sign in to PrimeTrade</h1>
+          <div className="auth-logo">TM</div>
+          <h1>Sign in to Task Manager</h1>
           <p>Enter your credentials to continue</p>
         </div>
 

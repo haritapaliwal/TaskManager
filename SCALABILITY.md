@@ -1,6 +1,6 @@
-# SCALABILITY.md – PrimeTrade Architecture at Scale
+# SCALABILITY.md – Task Manager Architecture at Scale
 
-This document describes the design decisions made to ensure PrimeTrade can scale horizontally and handle production traffic.
+This document describes the design decisions made to ensure Task Manager can scale horizontally and handle production traffic.
 
 ---
 

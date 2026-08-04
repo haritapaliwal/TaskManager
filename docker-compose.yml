@@ -4,40 +4,40 @@ services:
   # ── MongoDB ──────────────────────────────────────────────────────────────────
   mongo:
     image: mongo:7.0
-    container_name: primetrade_mongo
+    container_name: taskmanager_mongo
     restart: unless-stopped
     ports:
       - '27017:27017'
     volumes:
       - mongo_data:/data/db
     environment:
-      MONGO_INITDB_DATABASE: primetrade
+      MONGO_INITDB_DATABASE: taskmanager
     networks:
-      - primetrade_net
+      - taskmanager_net
 
   # ── Express API ───────────────────────────────────────────────────────────────
   api:
     build:
       context: ./server
       dockerfile: Dockerfile
-    container_name: primetrade_api
+    container_name: taskmanager_api
     restart: unless-stopped
     ports:
       - '5000:5000'
     env_file:
       - ./server/.env
     environment:
-      MONGO_URI: mongodb://mongo:27017/primetrade
+      MONGO_URI: mongodb://mongo:27017/taskmanager
     depends_on:
       - mongo
     volumes:
       - ./logs:/app/logs
     networks:
-      - primetrade_net
+      - taskmanager_net
 
 volumes:
   mongo_data:
 
 networks:
-  primetrade_net:
+  taskmanager_net:
     driver: bridge

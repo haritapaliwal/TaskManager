@@ -1,4 +1,4 @@
-# PrimeTrade – Full-Stack Task Management API
+# Task Manager – Full-Stack Task Management API
 
 A production-ready **MERN Stack** application with JWT authentication, role-based access control (RBAC), task management, and complete Swagger documentation.
 
@@ -7,7 +7,7 @@ A production-ready **MERN Stack** application with JWT authentication, role-base
 ## 🗂 Project Structure
 
 ```
-primetrade-backend/
+task-manager-backend/
 ├── server/
 │   ├── config/          # DB connection, Swagger config
 │   ├── controllers/     # Business logic (auth, tasks, admin)
@@ -52,7 +52,7 @@ npm run dev               # Starts on http://localhost:5173
 
 ### Default Admin Credentials
 To test the admin panel and RBAC features, use the following default credentials:
-- **Email:** `admin@primetrade.dev`
+- **Email:** `admin@taskmanager.dev`
 - **Password:** `adminpassword123`
 
 ---
@@ -77,7 +77,7 @@ docker-compose up --build
 |---|---|---|
 | `NODE_ENV` | Environment | `development` |
 | `PORT` | API port | `5000` |
-| `MONGO_URI` | MongoDB connection string | `mongodb://localhost:27017/primetrade` |
+| `MONGO_URI` | MongoDB connection string | `mongodb://localhost:27017/taskmanager` |
 | `JWT_ACCESS_SECRET` | Access token signing key | *(required)* |
 | `JWT_REFRESH_SECRET` | Refresh token signing key | *(required)* |
 | `JWT_ACCESS_EXPIRES_IN` | Access token TTL | `15m` |

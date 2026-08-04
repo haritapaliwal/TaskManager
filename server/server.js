@@ -56,7 +56,7 @@ app.use(mongoSanitize());
 app.get('/health', (req, res) => {
   res.status(200).json({
     success: true,
-    message: 'PrimeTrade API is running 🚀',
+    message: 'Task Manager API is running 🚀',
     environment: process.env.NODE_ENV,
     timestamp: new Date().toISOString(),
   });
@@ -70,7 +70,7 @@ app.use(
   '/api-docs',
   swaggerUi.serve,
   swaggerUi.setup(swaggerSpec, {
-    customSiteTitle: 'PrimeTrade API Docs',
+    customSiteTitle: 'Task Manager API Docs',
     swaggerOptions: { persistAuthorization: true }, // Keep auth token between reloads
   })
 );

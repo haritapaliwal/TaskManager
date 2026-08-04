@@ -122,8 +122,8 @@ const Dashboard = () => {
       {/* ── Navbar ── */}
       <nav className="navbar">
         <div className="nav-brand">
-          <span className="nav-logo">PT</span>
-          <span>PrimeTrade</span>
+          <span className="nav-logo">TM</span>
+          <span>Task Manager</span>
         </div>
         <div className="nav-actions">
           <span className="nav-user">👤 {user?.name}</span>

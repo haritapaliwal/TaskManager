@@ -36,9 +36,9 @@ const Register = () => {
     <div className="auth-page">
       <div className="auth-card">
         <div className="auth-header">
-          <div className="auth-logo">PT</div>
+          <div className="auth-logo">TM</div>
           <h1>Create an account</h1>
-          <p>Join PrimeTrade and manage your tasks</p>
+          <p>Join Task Manager and manage your tasks</p>
         </div>
 
         <form onSubmit={handleSubmit} className="auth-form">

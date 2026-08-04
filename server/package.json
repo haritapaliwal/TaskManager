@@ -1,5 +1,5 @@
 {
-  "name": "primetrade-backend",
+  "name": "task-manager-backend",
   "version": "1.0.0",
   "description": "Production-ready REST API with JWT auth, RBAC, and task management",
   "main": "server.js",
@@ -9,7 +9,7 @@
     "lint": "eslint ."
   },
   "keywords": ["express", "mongodb", "jwt", "rest-api", "mern"],
-  "author": "PrimeTrade",
+  "author": "TaskManager",
   "license": "ISC",
   "dependencies": {
     "bcryptjs": "^2.4.3",
