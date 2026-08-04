@@ -26,13 +26,17 @@ const app = express();
 // helmet sets secure HTTP response headers (X-XSS-Protection, etc.)
 app.use(helmet());
 
-// CORS — only allow requests from the configured client origin
-app.use(
-  cors({
-    origin: (origin, callback) => callback(null, true),
-    credentials: true, // Allow cookies to be sent cross-origin
-  })
-);
+// CORS — allow requests dynamically from any frontend origin with credentials
+app.use((req, res, next) => {
+  res.header('Access-Control-Allow-Origin', req.headers.origin || '*');
+  res.header('Access-Control-Allow-Credentials', 'true');
+  res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, PATCH, DELETE, OPTIONS');
+  res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept, Authorization');
+  if (req.method === 'OPTIONS') {
+    return res.sendStatus(200);
+  }
+  next();
+});
 
 // ─── Request Logging (Morgan → Winston) ──────────────────────────────────────
 // In development: colourful dev format; in production: combined (Apache-style)
